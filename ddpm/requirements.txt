@@ -1,0 +1,15 @@
+# Core deep learning & vision
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Numerical, imaging & plotting
+numpy>=1.24.0
+Pillow>=10.0.0
+matplotlib>=3.7.0
+
+# Evaluation metrics (FID matrix square root & cosine similarity)
+scipy>=1.10.0
+scikit-learn>=1.3.0
+
+# Progress bars (optional; scripts fall back gracefully if unavailable)
+tqdm>=4.65.0

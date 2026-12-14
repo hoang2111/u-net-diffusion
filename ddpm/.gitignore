@@ -1,0 +1,6 @@
+# Offline binary caches/packages exceed GitHub's 100 MB file limit
+packages/
+torch_cache/
+__pycache__/
+*.pyc
+.DS_Store

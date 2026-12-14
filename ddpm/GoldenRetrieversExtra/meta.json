@@ -1,0 +1,45 @@
+{
+    "labels": [
+        "golden_retriever"
+    ],
+    "amount_of_images": 1439,
+    "image_color_mode": "gray",
+    "image_size": "size_64",
+    "split": {
+        "train": 1016,
+        "val": 423,
+        "test": 0
+    },
+    "split_ratio": {
+        "train": 70,
+        "val": 30,
+        "test": 0
+    },
+    "description": "All the images are in the data folder (70% train / 30% val / 0% test).",
+    "total_creation_time": "0:00:48.987650",
+    "augmentation": {
+        "active": false,
+        "augmentation_count": 0,
+        "augmentations": [],
+        "description": "Augmented images have an _aug suffix."
+    },
+    "normalization": {
+        "mean": [
+            0.449
+        ],
+        "std": [
+            0.226
+        ],
+        "note": "Single-channel ImageNet average. Collapse images to 1 channel before normalising."
+    },
+    "about": {
+        "provide_by": "www.images.cv",
+        "useful_links": [
+            "https://images.cv/how-to-use",
+            "https://images.cv/faq",
+            "https://images.cv/computer-vision-dataset-categories",
+            "https://images.cv/computer-vision-image-datasets-index",
+            "https://images.cv/contact"
+        ]
+    }
+}
